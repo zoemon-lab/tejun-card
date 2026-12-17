@@ -1,0 +1,27 @@
+{
+  "name": "テジュンカード｜手順を1枚ずつ見せるカード",
+  "short_name": "テジュンカード",
+  "description": "そうじ・給食・実験・身じたくなどの手順を1枚ずつのカードにして、大きく見せます。絵文字か写真、読み上げ、手順ごとのタイマー、「できた」の印つき。大型モニターにも、子どものタブレットにも。並べて貼れる帯カード・チェック表の印刷、リンクでの配布",
+  "id": "/tejun-card/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
